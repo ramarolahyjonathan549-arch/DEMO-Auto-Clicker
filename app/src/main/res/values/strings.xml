@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_description">Finds and clicks the exact text configured by the user in the selected app.</string>
+</resources>
